@@ -1,0 +1,5 @@
+for activating venv:
+cd my_flask_project
+source venv/bin/activate
+for deactivating 
+just write deactivate in terminal
